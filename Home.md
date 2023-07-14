@@ -10,7 +10,7 @@ As the CS Athena SWAN outreach lead, we run a number of different activities for
 ### Introductions to CS:
 <img align="left" width="30" height="30" src="https://github.com/NadineAB/Brunel-CS-Outreach-Kits/assets/7339533/6dff3979-958f-4414-8800-1c96b00b61e1">  
 
-<a href="https://github.com/NadineAB/Brunel-CS-Outreach-Kits/blob/main/Introduction/Dream%20Big%20with%20Computer%20Science.pdf" target="_blank">Dream Big with Computer Science: Intro</a>
+<a href="https://github.com/NadineAB/Brunel-CS-Outreach-Kits/blob/main/Introduction/Dream%20Big%20with%20Computer%20Science.pdf" target="_blank">Dream Big with Computer Science: Introduction</a>
 
 # Hands-on workshop resources
 
