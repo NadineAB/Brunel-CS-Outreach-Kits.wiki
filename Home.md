@@ -1,7 +1,5 @@
 Welcome to the Brunel-CS-Outreach-Kits wiki!
 
-# Brunel CS Outreach Kits
-
 # Brunel CS Outreach Kits for Teachers & Students
 
 ###  <centering>  Inspire, Aspire, Accomplish </centering>
