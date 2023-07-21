@@ -1,5 +1,4 @@
 Welcome to the Brunel-CS-Outreach-Kits wiki!
-
 # Brunel CS Outreach Kits for Teachers & Students
 
 ###  <centering>  Inspire, Aspire, Accomplish </centering>
@@ -28,7 +27,7 @@ This workshop is suitable for young people in Years 7,8 and 9. All you need can 
 
 For this workshop:
 
-    - We will need one BBC micro: bit
+    - We will need one BBC micro: bit or you can use the simulator.
 
 <img align="left" width="30" height="30" src="https://github.com/NadineAB/Brunel-CS-Outreach-Kits/assets/7339533/6dff3979-958f-4414-8800-1c96b00b61e1">   
 
@@ -96,16 +95,32 @@ This workshop is suitable for young people in Years 11 and 12. For this workshop
 
 <img align="left" width="40" height="40" src="https://github.com/NadineAB/Brunel-CS-Outreach-Kits/assets/7339533/468172df-64d7-4ca0-9204-75b01b5dc982">   
 
-<a href="https://github.com/RozerinB/arcade" target="_blank">Token Source Code</a>
+<a href="https://github.com/RozerinB/arcade" target="_blank">Source Code</a>
 
 
 <img align="left" width="40" height="40" src="https://github.com/NadineAB/Brunel-CS-Outreach-Kits/assets/7339533/3c9ab631-7031-4383-bff8-a1b33277e8e2">   
 
 <a href="https://arcade.makecode.com/S89378-31731-87848-50316" target="_blank">Demo</a>
 
-### FEELME Workshop: Using AI to Recognising Emotions with Teachable Machine and BBC micro: bit.
+### FEELME Workshop: Using AI to Recognise Emotions with Teachable Machine and BBC micro: bit.
 
-This workshop is suitable for young people in Years 11, 12 and 13. For this workshop:
+This workshop is suitable for young people in Years 11 and 12. For this workshop:
 
-    - We will need to work with Teachable Machine, which is a web-based tool that makes creating machine learning models fast, and easy. 
+    - We will need to work with Teachable Machine.
+    - Teachable Machine is a web-based tool that makes creating machine learning models fast, and easy.
+    - We will need one BBC micro: bit or you can use the simulator.
+
+<img align="left" width="30" height="30" src="https://github.com/NadineAB/Brunel-CS-Outreach-Kits/assets/7339533/6dff3979-958f-4414-8800-1c96b00b61e1">   
+
+
+<a href="" target="_blank">Using AI to Recognise Emotions with Teachable Machine and BBC micro: bit</a>
+
+<img align="left" width="40" height="40" src="https://github.com/NadineAB/Brunel-CS-Outreach-Kits/assets/7339533/468172df-64d7-4ca0-9204-75b01b5dc982">   
+
+<a href="" target="_blank">Source Code</a>
+
+
+<img align="left" width="40" height="40" src="https://github.com/NadineAB/Brunel-CS-Outreach-Kits/assets/7339533/3c9ab631-7031-4383-bff8-a1b33277e8e2">   
+
+<a href="" target="_blank">Demo</a>
     
