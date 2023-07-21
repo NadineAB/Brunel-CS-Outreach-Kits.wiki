@@ -1,5 +1,4 @@
 Welcome to the Brunel-CS-Outreach-Kits wiki!
-# Brunel CS Outreach Kits for Teachers & Students
 
 ###  <centering>  Inspire, Aspire, Accomplish </centering>
 These resources are for teachers and students (Years 8,9,11 and 12), in which the workshops presented below enable learning about programming through making, engaging, challenging, and collaborating.
@@ -57,6 +56,9 @@ This workshop is suitable for young people in Years 10 and 11. For this workshop
 
 
 
+<img align="left" width="40" height="40" src="https://github.com/NadineAB/Brunel-CS-Outreach-Kits/assets/7339533/3c9ab631-7031-4383-bff8-a1b33277e8e2">   
+
+<a href="Robotics Workshop/Demo.MOV" target="_blank">Demo</a>
 
 ### Beat the Hacker Workshop: Cyber Security Programming with BBC micro: bit
 
@@ -120,7 +122,3 @@ This workshop is suitable for young people in Years 11 and 12. For this workshop
 <a href="" target="_blank">Source Code</a>
 
 
-<img align="left" width="40" height="40" src="https://github.com/NadineAB/Brunel-CS-Outreach-Kits/assets/7339533/3c9ab631-7031-4383-bff8-a1b33277e8e2">   
-
-<a href="" target="_blank">Demo</a>
-    
