@@ -13,7 +13,7 @@ As the CS Athena SWAN outreach team at Brunel, we ran a number of different acti
 
 ### Contributors: 
 - <a href="https://www.brunel.ac.uk/people/nadine-aburumman" target="_blank"> Nadine Aburumman (Athena SWAN Outreach Champion)</a>
-- <a href="https://www.linkedin.com/in/rozerin-baran/?originalSubdomain=uk" target="_blank">Rozerin Baran (CS Project Assistant)</a>
+- <a href="https://www.linkedin.com/in/rozerin-baran/?originalSubdomain=uk" target="_blank">Rozerin Baran (CS Intern)</a>
 
 ### Introductions to CS:
 <img align="left" width="30" height="30" src="https://github.com/NadineAB/Brunel-CS-Outreach-Kits/assets/7339533/6dff3979-958f-4414-8800-1c96b00b61e1">  
@@ -103,3 +103,9 @@ This workshop is suitable for young people in Years 11 and 12. For this workshop
 
 <a href="https://arcade.makecode.com/S89378-31731-87848-50316" target="_blank">Demo</a>
 
+### FEELME Workshop: Using AI to Recognising Emotions with Teachable Machine and BBC micro: bit.
+
+This workshop is suitable for young people in Years 11 and 12. For this workshop:
+
+    - We will need to work with Teachable Machine, which is a web-based tool that makes creating machine learning models fast, and easy. 
+    
