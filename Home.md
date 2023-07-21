@@ -105,7 +105,7 @@ This workshop is suitable for young people in Years 11 and 12. For this workshop
 
 ### FEELME Workshop: Using AI to Recognising Emotions with Teachable Machine and BBC micro: bit.
 
-This workshop is suitable for young people in Years 11 and 12. For this workshop:
+This workshop is suitable for young people in Years 11, 12 and 13. For this workshop:
 
     - We will need to work with Teachable Machine, which is a web-based tool that makes creating machine learning models fast, and easy. 
     
